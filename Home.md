@@ -18,3 +18,6 @@ Welcome to the Learn-reactjs-and-Concepts wiki!
 * If you don't use something in render(), it shouldn't be in the state.
 
 * Props is read-only attribute, Props can only be derived from a parent component, but cannot be modified.
+
+## 3. **Handling Event**
+ [ event.preventDefault()](https://medium.com/@ericclemmons/react-event-preventdefault-78c28c950e46)
