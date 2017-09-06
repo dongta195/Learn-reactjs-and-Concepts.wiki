@@ -2,6 +2,19 @@ Welcome to the Learn-reactjs-and-Concepts wiki!
 
 ## 1. [**Lifecycle Methods** ](https://viblo.asia/p/vong-doi-cua-mot-component-trong-reactjs-voi-es6-aWj531qPZ6m)
 
+> Every second the browser calls the tick() method. Inside it, the Clock component schedules a UI update by calling setState() with an object containing the current time. Thanks to the setState() call, React knows the state has changed, and calls render() method again to learn what should be on the screen. This time, this.state.date in the render() method will be different, and so the render output will include the updated time. React updates the DOM accordingly
+
+`    render(){`
+        `console.log("thiet la vi dieu");`
+        `return(`
+            `<div>`
+                `<p>{this.state.date.toLocaleTimeString()}</p>`
+            `</div>`
+        `)`
+    `} `
+
 ## 2. **Props vs State**
 
 * If you don't use something in render(), it shouldn't be in the state.
+
+* Props is read-only attribute, Props can only be derived from a parent component, but cannot be modified.
