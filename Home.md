@@ -21,3 +21,7 @@ Welcome to the Learn-reactjs-and-Concepts wiki!
 
 ## 3. **Handling Event**
  [ event.preventDefault()](https://medium.com/@ericclemmons/react-event-preventdefault-78c28c950e46)
+
+## 4. **List and Key**
+
+> Keys help React identify which items have changed, are added, or are removed. Keys should be given to the elements inside the array to give the elements a stable identity.
